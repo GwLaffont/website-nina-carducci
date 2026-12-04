@@ -8,7 +8,9 @@
       name="description"
       content="Nina Carducci, Photographe à Bordeaux et sa région, se déplace en Île-de-France pour prendre vos photos."
     >
-
+    <!-- Icon -->
+     <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg" />
+    <!-- Icon -->
     <!-- Open graph card-->
     <meta property="og:site_name" content="ninacarducci" >
     <meta property="og:type" content="website" >
@@ -50,7 +52,10 @@
     >
     <!-- Twitter card-->
 
-    <link rel="stylesheet" href="./assets/bootstrap/bootstrap.min.css" >
+    <!--<link rel="stylesheet" href="./assets/bootstrap/bootstrap.min.css" >-->
+    <link rel="preload" href="./assets/bootstrap/bootstrap.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="./assets/bootstrap/bootstrap.min.css"></noscript>
+
     <link rel="stylesheet" href="./assets/style.min.css" >
     <link rel="preconnect" href="https://fonts.googleapis.com" >
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin >
@@ -59,6 +64,12 @@
       rel="stylesheet"
     >
 
+    <!-- Defer example (I'd have to cut up the CSS?)
+
+    <link rel="preload" href="style.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="style.min.css"></noscript>
+    
+    -->
     <!-- Données structurées -->
 
     <script type="application/ld+json">
@@ -142,6 +153,12 @@
           <div class="carousel-item active">
             <img
               src="./assets/images/slider/ryoji-iwata-wUZjnOv7t0g-unsplash.webp"
+              srcset="./assets/images/slider/ryoji-iwata-wUZjnOv7t0g-unsplash-3000.webp 3000w,
+              ./assets/images/slider/ryoji-iwata-wUZjnOv7t0g-unsplash-2000.webp 2000w,
+              ./assets/images/slider/ryoji-iwata-wUZjnOv7t0g-unsplash-1000.webp 1000w,
+              ./assets/images/slider/ryoji-iwata-wUZjnOv7t0g-unsplash-600.webp 600w,
+              ./assets/images/slider/ryoji-iwata-wUZjnOv7t0g-unsplash-400.webp 400w,
+              ./assets/images/slider/ryoji-iwata-wUZjnOv7t0g-unsplash-350.webp 350w,"
               fetchpriority="high"
               class="d-block w-100"
               alt="Ryoji Iwata"
@@ -193,6 +210,8 @@
         <div class="picture left">
           <img
             src="./assets/images/nina.webp"
+            srcset="./assets/images/nina-248.webp 248w,
+                    ./assets/images/nina-400.webp 400w"
             fetchpriority="high"
             alt="Nina Carducci"
           >
